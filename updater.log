@@ -30757,3 +30757,30 @@ Toplam 0 kanal bulundu
 2026-12-05 05:16:57,009 [ERROR] Site yapısı değişmiş olabilir.
 2026-12-05 05:16:57,076 [INFO] 
 Chrome kapatıldı
+2026-12-05 14:55:11,489 [INFO] =================================================================
+2026-12-05 14:55:11,490 [INFO] 🚀 INA TV M3U8 Scraper Başladı
+2026-12-05 14:55:11,490 [INFO] ⏰ 2026-12-05 14:55:11
+2026-12-05 14:55:11,490 [INFO] 🌐 Hedef: https://inattv1290.xyz/
+2026-12-05 14:55:11,490 [INFO] =================================================================
+2026-12-05 14:55:11,490 [INFO] Mevcut M3U: 31 INA TV kanalı, 0 diğer kanal
+2026-12-05 14:55:11,490 [INFO] 
+Chrome başlatılıyor...
+2026-12-05 14:55:11,490 [INFO] ====== WebDriver manager ======
+2026-12-05 14:55:13,540 [INFO] Get LATEST chromedriver version for google-chrome
+2026-12-05 14:55:13,623 [INFO] There is no [linux64] chromedriver "158.0.8127.107" for browser google-chrome "158.0.8127" in cache
+2026-12-05 14:55:13,660 [INFO] There is no [linux64] chromedriver "158.0.8127.107" for browser google-chrome "158.0.8127" in cache
+2026-12-05 14:55:13,660 [INFO] Get LATEST chromedriver version for google-chrome
+2026-12-05 14:55:13,814 [INFO] WebDriver version 158.0.8127.107 selected
+2026-12-05 14:55:13,822 [INFO] Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.107/linux64/chromedriver-linux64.zip
+2026-12-05 14:55:13,822 [INFO] About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.107/linux64/chromedriver-linux64.zip
+2026-12-05 14:55:13,929 [INFO] Driver downloading response is 200
+2026-12-05 14:55:14,290 [INFO] Driver has been saved in cache [/home/runner/.wdm/drivers/chromedriver/linux64/158.0.8127.107]
+2026-12-05 14:55:20,164 [INFO] Ana sayfa taranıyor: https://inattv1290.xyz/
+2026-12-05 14:55:29,141 [WARNING] A tag ile kanal bulunamadı, JS render deneniyor...
+2026-12-05 14:55:29,150 [INFO] 
+Toplam 0 kanal bulundu
+
+2026-12-05 14:55:29,150 [ERROR] ❌ Hiç kanal bulunamadı!
+2026-12-05 14:55:29,150 [ERROR] Site yapısı değişmiş olabilir.
+2026-12-05 14:55:29,218 [INFO] 
+Chrome kapatıldı
